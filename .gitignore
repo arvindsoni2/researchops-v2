@@ -1,0 +1,28 @@
+# secrets — NEVER commit
+.env
+
+# database and runtime output
+researchops.db
+researchops.lock
+runs/
+logs/
+backups/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+dist/
+build/
+wheels/
+
+# tools
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# editor
+.vscode/
+.idea/
+*.swp

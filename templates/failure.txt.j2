@@ -1,0 +1,16 @@
+ResearchOps — run failed: {{ topic.slug }}
+
+Run started:   {{ run_log.started_at.strftime('%Y-%m-%d %H:%M UTC') }}
+Status:        {{ run_log.status }}
+{% if run_log.error %}
+Error:         {{ run_log.error }}
+{% endif %}
+Items before failure: {{ run_log.items_considered }}
+
+Full log: runs/{{ topic.slug }}/
+
+To re-run manually:
+  python -m researchops test-topic {{ topic.slug }}
+
+To check cost:
+  python -m researchops budget
